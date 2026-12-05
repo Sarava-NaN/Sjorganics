@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420"><defs><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset=".85" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></linearGradient></defs><ellipse cx="150" cy="412" rx="95" ry="6" fill="#000" opacity=".12"/>
+<rect x="116" y="8" width="68" height="44" rx="7" fill="#1a1a1a"/><rect x="116" y="8" width="68" height="44" rx="7" fill="url(#hl)"/>
+<rect x="124" y="52" width="52" height="30" fill="#e8f1f4" opacity=".8"/>
+<path d="M124 82 C124 104 58 110 58 152 L58 384 Q58 408 84 408 L216 408 Q242 408 242 384 L242 152 C242 110 176 104 176 82Z" fill="#a85a14" stroke="#00000022" stroke-width="2"/>
+<path d="M124 82 C124 104 58 110 58 152 L58 384 Q58 408 84 408 L216 408 Q242 408 242 384 L242 152 C242 110 176 104 176 82Z" fill="url(#hl)"/>
+<path d="M72 168 Q72 146 100 146 L200 146 Q228 146 228 168 L228 372 Q228 384 216 384 L84 384 Q72 384 72 372Z" fill="#fffdf0" stroke="#7a1020" stroke-width="3"/>
+<path d="M150 158 C141 170 140 176 150 180 C160 176 159 170 150 158Z" fill="#6b3410"/><path d="M150 158 q10 -6 14 -2 q-6 6 -14 2z" fill="#3a9a3a"/>
+<rect x="92" y="190" width="116" height="22" rx="11" fill="#7a1020"/><text x="150" y="206" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="14" fill="#fff" text-anchor="middle">SJ Organic</text>
+<text x="150" y="226" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-weight="700" font-size="10" fill="#7a1020" text-anchor="middle">Health in every drop</text>
+<rect x="88" y="234" width="124" height="22" rx="4" fill="#7a1020" opacity=".12"/><text x="150" y="250" font-family="'Noto Sans Tamil','Latha','Nirmala UI',Arial,sans-serif" font-weight="700" font-size="13" fill="#7a1020" text-anchor="middle" textLength="112" lengthAdjust="spacingAndGlyphs">கருப்பட்டி நல்லெண்ணெய்</text>
+<text x="150" y="272" font-family="Arial,sans-serif" font-size="11" fill="#333" text-anchor="middle">Cold Pressed</text>
+<rect x="86" y="277" width="128" height="26" rx="5" fill="#7a1020"/><text x="150" y="295" font-family="Arial,sans-serif" font-weight="700" font-size="15" fill="#fff" text-anchor="middle">Sesame Oil</text>
+<text x="150" y="316" font-family="Arial,sans-serif" font-size="10" fill="#555" text-anchor="middle">with Karupatti</text>
+<g transform="translate(150 336)"><rect x="-34" y="-8" width="22" height="18" rx="4" fill="#6b3a12"/><rect x="-10" y="-14" width="22" height="18" rx="4" fill="#8a4b12"/><rect x="14" y="-6" width="22" height="18" rx="4" fill="#5a2e0e"/></g>
+<rect x="112" y="354" width="76" height="20" rx="10" fill="#7a1020"/><text x="150" y="368" font-family="Arial,sans-serif" font-weight="700" font-size="11" fill="#fff" text-anchor="middle">1 Litre</text></svg>
